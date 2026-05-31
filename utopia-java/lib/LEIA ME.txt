@@ -1,0 +1,25 @@
+============================================================
+  DRIVER H2 — LEIA COM ATENCAO
+============================================================
+ 
+Esta pasta (lib) contem o driver do banco H2:
+ 
+    h2-2.2.224.jar
+ 
+>>> PASSO OBRIGATORIO <<<
+Apenas ter o arquivo aqui NAO basta. Voce precisa adiciona-lo
+como biblioteca no IntelliJ (uma unica vez):
+ 
+    Botao direito em h2-2.2.224.jar  ->  "Add as Library..."  ->  OK
+ 
+Sem esse passo, o programa mostra o erro:
+    "Driver H2 nao encontrado"
+e nao consegue conectar ao banco.
+ 
+------------------------------------------------------------
+SE O ARQUIVO NAO ESTIVER AQUI
+------------------------------------------------------------
+Baixe (download direto) e salve nesta pasta com o nome exato
+h2-2.2.224.jar:
+ 
+   https://repo1.maven.org/maven2/com/h2database/h2/2.2.224/h2-2.2

@@ -1,0 +1,107 @@
+2026-05-31 00:15:25.007706-03:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_MUNICIPIO" not found (this database is empty); SQL statement:
+SELECT * FROM TB_MUNICIPIO ORDER BY SCORE_UTOPIA ASC [42104-224]
+2026-05-31 00:15:25.019704-03:00 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_MUNICIPIO" not found (this database is empty); SQL statement:
+INSERT INTO TB_MUNICIPIO
+  (ID, NOME, REGIAO, POPULACAO, IDH, AREA_KM2,
+   SCORE_UTOPIA, RISCO_ENCHENTES, COBERTURA_VERDE,
+   INFRAESTRUTURA, SAUDE_PUBLICA, EDUCACAO)
+VALUES (SEQ_MUNICIPIO.NEXTVAL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ [42104-224]
+2026-05-31 00:15:25.021703-03:00 jdbc[5]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_MUNICIPIO" not found (this database is empty); SQL statement:
+INSERT INTO TB_MUNICIPIO
+  (ID, NOME, REGIAO, POPULACAO, IDH, AREA_KM2,
+   SCORE_UTOPIA, RISCO_ENCHENTES, COBERTURA_VERDE,
+   INFRAESTRUTURA, SAUDE_PUBLICA, EDUCACAO)
+VALUES (SEQ_MUNICIPIO.NEXTVAL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ [42104-224]
+2026-05-31 00:15:25.024701-03:00 jdbc[6]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_MUNICIPIO" not found (this database is empty); SQL statement:
+INSERT INTO TB_MUNICIPIO
+  (ID, NOME, REGIAO, POPULACAO, IDH, AREA_KM2,
+   SCORE_UTOPIA, RISCO_ENCHENTES, COBERTURA_VERDE,
+   INFRAESTRUTURA, SAUDE_PUBLICA, EDUCACAO)
+VALUES (SEQ_MUNICIPIO.NEXTVAL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ [42104-224]
+2026-05-31 00:15:25.025703-03:00 jdbc[7]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_MUNICIPIO" not found (this database is empty); SQL statement:
+INSERT INTO TB_MUNICIPIO
+  (ID, NOME, REGIAO, POPULACAO, IDH, AREA_KM2,
+   SCORE_UTOPIA, RISCO_ENCHENTES, COBERTURA_VERDE,
+   INFRAESTRUTURA, SAUDE_PUBLICA, EDUCACAO)
+VALUES (SEQ_MUNICIPIO.NEXTVAL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ [42104-224]
+2026-05-31 00:15:25.028704-03:00 jdbc[8]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_MUNICIPIO" not found (this database is empty); SQL statement:
+INSERT INTO TB_MUNICIPIO
+  (ID, NOME, REGIAO, POPULACAO, IDH, AREA_KM2,
+   SCORE_UTOPIA, RISCO_ENCHENTES, COBERTURA_VERDE,
+   INFRAESTRUTURA, SAUDE_PUBLICA, EDUCACAO)
+VALUES (SEQ_MUNICIPIO.NEXTVAL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ [42104-224]
+2026-05-31 00:15:25.030704-03:00 jdbc[9]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_MUNICIPIO" not found (this database is empty); SQL statement:
+INSERT INTO TB_MUNICIPIO
+  (ID, NOME, REGIAO, POPULACAO, IDH, AREA_KM2,
+   SCORE_UTOPIA, RISCO_ENCHENTES, COBERTURA_VERDE,
+   INFRAESTRUTURA, SAUDE_PUBLICA, EDUCACAO)
+VALUES (SEQ_MUNICIPIO.NEXTVAL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ [42104-224]
+2026-05-31 00:15:25.033704-03:00 jdbc[10]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_MUNICIPIO" not found (this database is empty); SQL statement:
+INSERT INTO TB_MUNICIPIO
+  (ID, NOME, REGIAO, POPULACAO, IDH, AREA_KM2,
+   SCORE_UTOPIA, RISCO_ENCHENTES, COBERTURA_VERDE,
+   INFRAESTRUTURA, SAUDE_PUBLICA, EDUCACAO)
+VALUES (SEQ_MUNICIPIO.NEXTVAL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ [42104-224]
+2026-05-31 00:15:25.035703-03:00 jdbc[11]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_MUNICIPIO" not found (this database is empty); SQL statement:
+INSERT INTO TB_MUNICIPIO
+  (ID, NOME, REGIAO, POPULACAO, IDH, AREA_KM2,
+   SCORE_UTOPIA, RISCO_ENCHENTES, COBERTURA_VERDE,
+   INFRAESTRUTURA, SAUDE_PUBLICA, EDUCACAO)
+VALUES (SEQ_MUNICIPIO.NEXTVAL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ [42104-224]
+2026-05-31 00:15:25.037703-03:00 jdbc[12]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_MUNICIPIO" not found (this database is empty); SQL statement:
+INSERT INTO TB_MUNICIPIO
+  (ID, NOME, REGIAO, POPULACAO, IDH, AREA_KM2,
+   SCORE_UTOPIA, RISCO_ENCHENTES, COBERTURA_VERDE,
+   INFRAESTRUTURA, SAUDE_PUBLICA, EDUCACAO)
+VALUES (SEQ_MUNICIPIO.NEXTVAL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ [42104-224]
+2026-05-31 00:15:25.038703-03:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_MUNICIPIO" not found (this database is empty); SQL statement:
+INSERT INTO TB_MUNICIPIO
+  (ID, NOME, REGIAO, POPULACAO, IDH, AREA_KM2,
+   SCORE_UTOPIA, RISCO_ENCHENTES, COBERTURA_VERDE,
+   INFRAESTRUTURA, SAUDE_PUBLICA, EDUCACAO)
+VALUES (SEQ_MUNICIPIO.NEXTVAL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ [42104-224]
+2026-05-31 00:15:25.040706-03:00 jdbc[14]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_MUNICIPIO" not found (this database is empty); SQL statement:
+INSERT INTO TB_MUNICIPIO
+  (ID, NOME, REGIAO, POPULACAO, IDH, AREA_KM2,
+   SCORE_UTOPIA, RISCO_ENCHENTES, COBERTURA_VERDE,
+   INFRAESTRUTURA, SAUDE_PUBLICA, EDUCACAO)
+VALUES (SEQ_MUNICIPIO.NEXTVAL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ [42104-224]
+2026-05-31 00:15:25.042703-03:00 jdbc[15]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_MUNICIPIO" not found (this database is empty); SQL statement:
+INSERT INTO TB_MUNICIPIO
+  (ID, NOME, REGIAO, POPULACAO, IDH, AREA_KM2,
+   SCORE_UTOPIA, RISCO_ENCHENTES, COBERTURA_VERDE,
+   INFRAESTRUTURA, SAUDE_PUBLICA, EDUCACAO)
+VALUES (SEQ_MUNICIPIO.NEXTVAL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ [42104-224]
+2026-05-31 00:15:25.044704-03:00 jdbc[16]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Table "TB_MUNICIPIO" not found (this database is empty); SQL statement:
+INSERT INTO TB_MUNICIPIO
+  (ID, NOME, REGIAO, POPULACAO, IDH, AREA_KM2,
+   SCORE_UTOPIA, RISCO_ENCHENTES, COBERTURA_VERDE,
+   INFRAESTRUTURA, SAUDE_PUBLICA, EDUCACAO)
+VALUES (SEQ_MUNICIPIO.NEXTVAL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+ [42104-224]

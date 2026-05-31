@@ -1,13 +1,13 @@
 <div align="center">
 
 # 🛰️ UTOPIA
-### Urban Intelligence Platform — Inteligência Espacial para Cidades
+### Urban Intelligence Platform - Inteligência Espacial para Cidades
 
 [![FIAP](https://img.shields.io/badge/🎓_FIAP-Global_Solution_2026-red?style=for-the-badge)](#)
 [![Java](https://img.shields.io/badge/Java_17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)](#)
 [![H2](https://img.shields.io/badge/Banco_H2-09476B?style=for-the-badge&logo=h2&logoColor=white)](#)
 
-**Solução desenvolvida para o Global Solution 2026 — Desafio Space Connect**
+**Solução desenvolvida para o Global Solution 2026 - Desafio Space Connect**
 Traduzindo dados de satélite em decisões urbanas para cidades mais inteligentes e resilientes.
 
 </div>
@@ -238,7 +238,7 @@ Para zerar o banco, basta apagar a pasta `data/` e rodar novamente.
 <div align="center">
 
 **Gabriel Vasconcellos Gomes**
-FIAP — Sistemas de Informação · 2026
+FIAP · 2026
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/gabriel-vasconcellos-gomes-76a246246/)
 [![Email](https://img.shields.io/badge/Email-Contato-D14836?style=for-the-badge&logo=gmail)](mailto:gabriel.gomes0410@gmail.com)
